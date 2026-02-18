@@ -30,6 +30,21 @@ function App() {
             <p className="read-the-docs">
                 <Trans>Click on the Vite and React logos to learn more</Trans>
             </p>
+            <nav className={'notranslate'} translate={'no'}>
+                Change language:
+                <a href={'?lang=ko'}>
+                    <img src={'/lang/ko.svg'} alt={'한국어'}/> 한국어
+                </a>
+                <a href={'?lang=en'}>
+                    <img src={'/lang/en.svg'} alt={'English'}/> English
+                </a>
+                <a href={'?lang=fr'}>
+                    <img src={'/lang/fr.svg'} alt={'français'}/> français
+                </a>
+                <a href={'?lang=ja'}>
+                    <img src={'/lang/ja.svg'} alt={'日本語'}/> 日本語
+                </a>
+            </nav>
         </>
     )
 }

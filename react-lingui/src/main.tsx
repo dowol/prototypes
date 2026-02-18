@@ -11,6 +11,7 @@ import {messages as fr_msg} from './locales/fr';
 import {messages as ja_msg} from './locales/ja';
 
 
+const lang = new URLSearchParams(window.location.search).get('lang') || 'en';
 
 i18n.load({
     en: en_msg,
@@ -19,7 +20,7 @@ i18n.load({
     ja: ja_msg
 });
 
-i18n.activate(new URLSearchParams(window.location.search).get('lang') || 'en');
+i18n.activate(lang);
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
